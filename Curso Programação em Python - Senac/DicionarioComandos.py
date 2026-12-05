@@ -75,3 +75,5 @@
 #breakpoint() é uma função que permite pausar a execução do código em um ponto específico, nesse caso, a função é usada para pausar a execução do código quando o pedido informado pelo usuário for igual a 3.
 # exemplo de breakpoint(): if pedido ==3: # nesse caso, a função breakpoint() será executada e a execução do código será pausada, permitindo que o usuário inspecione o estado do programa e depure o código.
 
+# \n é um caractere de escape que representa uma nova linha, nesse caso, o caractere é usado para pular uma linha no console.
+# exemplo de \n: print("\n=== PROCESSANDO PEDIDO ===") # nesse caso, o caractere \n é usado para pular uma linha no console antes de exibir a mensagem "=== PROCESSANDO PEDIDO ===".
