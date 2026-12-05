@@ -75,3 +75,5 @@
 #breakpoint() é uma função que permite pausar a execução do código em um ponto específico, nesse caso, a função é usada para pausar a execução do código quando o pedido informado pelo usuário for igual a 3.
 # exemplo de breakpoint(): if pedido ==3: # nesse caso, a função breakpoint() será executada e a execução do código será pausada, permitindo que o usuário inspecione o estado do programa e depure o código.
 
+#olá Mundo! é uma mensagem que será exibida na tela, nesse caso, a mensagem é exibida quando o usuário informa que é aluno ou professor.
+# exemplo de olá Mundo!: print("Olá Mundo!") # nesse caso, a mensagem "
