@@ -77,3 +77,11 @@
 
 # \n é um caractere de escape que representa uma nova linha, nesse caso, o caractere é usado para pular uma linha no console.
 # exemplo de \n: print("\n=== PROCESSANDO PEDIDO ===") # nesse caso, o caractere \n é usado para pular uma linha no console antes de exibir a mensagem "=== PROCESSANDO PEDIDO ===".
+
+#Return é uma instrução que permite retornar um valor de uma função, nesse caso, a instrução é usada para retornar o valor da soma de a e b.
+# exemplo de return: return resultado # nesse caso, a instrução return retorna o valor da variável resultado, que é a soma de a e b, para o ponto onde a função foi chamada.
+
+# def é um parâmetro que indica que a função não possui parâmetros, nesse caso, a função saudacao() não possui parâmetros.
+# exemplo de def: def saudacao(): # nesse caso, a função saudacao() não possui parâmetros, e ao ser chamada, exibirá a mensagem "Olá! Bem-vindo ao Senac!" no console.
+# 
+#  
