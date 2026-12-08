@@ -83,5 +83,7 @@
 
 # def é um parâmetro que indica que a função não possui parâmetros, nesse caso, a função saudacao() não possui parâmetros.
 # exemplo de def: def saudacao(): # nesse caso, a função saudacao() não possui parâmetros, e ao ser chamada, exibirá a mensagem "Olá! Bem-vindo ao Senac!" no console.
-# 
-#  
+
+#  Escopo de variavel é o contexto em que uma variável é definida e acessível, nesse caso, a variável resultado é definida dentro da função somar() e só pode ser acessada dentro dessa função.
+# exemplo de escopo de variavel: def somar(a, b): # nesse caso, a variável resultado é definida dentro da função somar() e só pode ser acessada dentro dessa função.
+
